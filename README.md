@@ -82,6 +82,10 @@ app()->setLocale($locale);
 
 The MIT License (MIT). Please see [LICENSE.md](LICENSE.md) for more information.
 
+## ⚠️ Disclaimer
+
+Inertia i18n is provided **"as is"**, without warranty of any kind. You use it at your own risk, and the authors are not liable for any loss or damage, to the maximum extent permitted by law. Read the full [disclaimer](DISCLAIMER.md).
+
 ---
 
 <p align="center">Made with ♥ for the Laravel community</p>
